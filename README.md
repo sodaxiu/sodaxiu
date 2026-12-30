@@ -24,7 +24,7 @@
   </p>
 </div>
 
-<p align="center"><b>🧬 How I Build</b></p>
+<p align="center"><b>🧬 My Process</b></p>
 
 
 ```mermaid
