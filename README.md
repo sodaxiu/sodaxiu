@@ -24,7 +24,8 @@
   </p>
 </div>
 
-🧬  How I Build
+<p align="center"><b>🧬 How I Build</b></p>
+
 
 ```mermaid
 flowchart LR
