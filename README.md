@@ -14,7 +14,9 @@
 ![](https://streak-stats.demolab.com/?user=sodaxiu&theme=one_dark_pro&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=sodaxiu&theme=one_dark_pro&hide_border=true&include_all_commits=false&count_private=true&layout=compact)<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D contribution graph" />
+</div><!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 <!--
 **sodaxiu/sodaxiu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
