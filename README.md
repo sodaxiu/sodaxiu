@@ -24,6 +24,25 @@
   </p>
 </div>
 
+🧬  How I Build
+
+```mermaid
+flowchart LR
+  A([🔍 Find the gap]) --> B([📚 Research])
+  B --> C([🧪 Prototype])
+  C --> D["⚙️ Engineer<br/>API · Data · Infra"]
+  D --> E([🚀 Deploy])
+  E --> F([📡 Monitor])
+  F --> A
+  style A fill:#0d1117,stroke:#00f5d4,color:#fff
+  style B fill:#0d1117,stroke:#9b5de5,color:#fff
+  style C fill:#0d1117,stroke:#f15bb5,color:#fff
+  style D fill:#0d1117,stroke:#fee440,color:#fff
+  style E fill:#0d1117,stroke:#00bbf9,color:#fff
+  style F fill:#0d1117,stroke:#00f5d4,color:#fff
+
+```
+
 
 
 ![](https://github-readme-stats.shion.dev/api?username=sodaxiu&theme=one_dark_pro&hide_border=true&include_all_commits=false&count_private=true)<br/>
