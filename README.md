@@ -49,14 +49,7 @@ flowchart LR
 ![](https://github-readme-stats.shion.dev/api?username=sodaxiu&theme=one_dark_pro&hide_border=true&include_all_commits=false&count_private=true)<br/>
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=sodaxiu&theme=one_dark_pro&hide_border=true&include_all_commits=false&count_private=true&layout=compact)<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-<br/>
-<br/>
-
-<p align="center">
-  <a href="mailto:cartiervn3@gmail.com">
-    <img src="https://img.shields.io/badge/Email-cartiervn3@gmail.com-4B8BBE?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+l
 
 
  
