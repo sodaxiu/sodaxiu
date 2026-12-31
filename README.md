@@ -64,7 +64,7 @@ flowchart LR
 
 <br>
 
-<img src="https://github-widgetbox.vercel.app/api/profile?username=sodaxiu&data=followers,repositories,stars&theme=darkmode" width=500>
+
 
 <br>
 
