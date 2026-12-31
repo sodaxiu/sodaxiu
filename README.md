@@ -54,7 +54,12 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://github.com/sodaxiu/sodaxiu/blob/main/gengar.gif?raw=true" width="200px">
+<div align="center">
+
+<img src="./224327.gif" width="350px">
+
+</div>
+
 
 <br>
 
