@@ -6,4 +6,12 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,python,go,java&theme=dark&perline=6" alt="Skills" />
 </div>
 
-![snake gif](https://github.com/sodaxiu/sodaxiu/blob/output/github-contribution-grid-snake.svg)
+<br>
+
+<img src="https://github-widgetbox.vercel.app/api/profile?username=sodaxiu&data=followers,repositories,stars&theme=darkmode" width=500>
+
+<br>
+
+![GitHub Streak](https://streak-stats.demolab.com?user=sodaxiu&theme=midnight-purple&hide_border=true&background=0d0d0d&ring=9B59B6&fire=BF5FFF&currStreakLabel=9B59B6)
+
+</div>
