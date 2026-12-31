@@ -5,3 +5,5 @@
   <br /><br />
   <img src="https://skillicons.dev/icons?i=html,css,js,python,go,java&theme=dark&perline=6" alt="Skills" />
 </div>
+
+![snake gif](https://github.com/sodaxiu/sodaxiu/blob/output/github-contribution-grid-snake.svg)
