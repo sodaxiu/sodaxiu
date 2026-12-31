@@ -52,6 +52,25 @@ flowchart LR
 
 ![snake gif](https://github.com/sodaxiu/sodaxiu/blob/output/github-contribution-grid-snake.svg)
 
+<div align="center">
+
+<img src="https://github.com/sodaxiu/sodaxiu/blob/main/gengar.gif?raw=true" width="200px">
+
+<br>
+
+<img src="https://count.getloli.com/get/@:sodaxiu?darkmode=0"/>
+
+<br>
+
+<br>
+
+<img src="https://github-widgetbox.vercel.app/api/profile?username=sodaxiu&data=followers,repositories,stars&theme=darkmode" width=500>
+
+<br>
+
+
+
+</div>
 
  
 
