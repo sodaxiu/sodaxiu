@@ -56,7 +56,7 @@ flowchart LR
 
 <div align="center">
 
-<img src="./224327.gif" width="350px">
+<img src="./blackgoku.gif" width="350px">
 
 </div>
 
