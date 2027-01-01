@@ -16,8 +16,6 @@
 
 <br>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=sodaxiu&theme=midnight-purple&hide_border=true&background=0d0d0d&ring=9B59B6&fire=BF5FFF&currStreakLabel=9B59B6)
-
-</div>
-</div>
-
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=sodaxiu&theme=midnight-purple&hide_border=true&background=0d0d0d&ring=9B59B6&fire=BF5FFF&currStreakLabel=9B59B6&timezone=Asia/Seoul&v=2027" alt="GitHub Streak" />
+</p>
