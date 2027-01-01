@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./gengar.gif" width="350" alt="Gengar" />
+  <img src="./Unknown 2.gif" width="350" alt="Gengar" />
   <br /><br />
   <img src="https://count.getloli.com/get/@:sodaxiu?darkmode=0" alt="Visitor counter" />
   <br /><br />
